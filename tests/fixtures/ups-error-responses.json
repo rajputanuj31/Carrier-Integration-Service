@@ -1,0 +1,42 @@
+{
+  "badRequest": {
+    "response": {
+      "errors": [
+        {
+          "code": "111210",
+          "message": "The requested service is unavailable between the selected locations."
+        }
+      ]
+    }
+  },
+  "unauthorized": {
+    "response": {
+      "errors": [
+        {
+          "code": "250003",
+          "message": "Invalid Access License number"
+        }
+      ]
+    }
+  },
+  "rateLimited": {
+    "response": {
+      "errors": [
+        {
+          "code": "429001",
+          "message": "Rate limit exceeded. Please retry after some time."
+        }
+      ]
+    }
+  },
+  "serverError": {
+    "response": {
+      "errors": [
+        {
+          "code": "500001",
+          "message": "Internal server error. Please try again later."
+        }
+      ]
+    }
+  }
+}

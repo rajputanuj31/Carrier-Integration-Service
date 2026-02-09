@@ -1,0 +1,7 @@
+{
+  "access_token": "eyJhbGciOiJSUzM4NCIsInR5cCI6IkpXVCJ9.mock-token-payload",
+  "token_type": "Bearer",
+  "issued_at": "1700000000000",
+  "expires_in": "14399",
+  "status": "approved"
+}
